@@ -27,3 +27,15 @@
     --indicator-display: none;
   }
 }
+
+@media (width >= 1024px) {
+  :root.theme-light {
+    --header-shadow: #ff0070;
+  }
+}
+
+@media (width >= 1024px) and (prefers-color-scheme: light) {
+  :root:not(.theme-dark) {
+    --header-shadow: #ff0070;
+  }
+}
